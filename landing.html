@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INES Career Hub - Transform Your Future</title>
+    
+    <!-- Meta Tags -->
+    <meta name="description" content="Rwanda's Premier Multi-Departmental Career Platform - Connecting INES Students with Opportunities">
+    <meta name="keywords" content="INES, career, students, opportunities, Rwanda, university, jobs, internships">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/landing-new.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="image.png">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <img src="image.png" alt="INES Logo">
+            </div>
+            <div class="loading-text">
+                <h2>INES Career Hub</h2>
+                <p>Preparing your future...</p>
+            </div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="landing-nav" id="landingNav">
+        <div class="nav-container">
+            <a href="landing.html" class="nav-brand">
+                <img src="image.png" alt="INES Logo" class="nav-logo">
+                <span class="nav-title">INES Career Hub</span>
+            </a>
+            
+            <div class="nav-menu" id="navMenu">
+                <a href="landing.html" class="nav-link active">Home</a>
+                <a href="index.html" class="nav-link">Platform</a>
+                <a href="opportunities.html" class="nav-link">Opportunities</a>
+                <a href="skills.html" class="nav-link">Skills</a>
+                <a href="network.html" class="nav-link">Network</a>
+            </div>
+            
+            <div class="nav-actions">
+                <a href="index.html" class="btn btn-outline">Sign In</a>
+                <a href="index.html" class="btn btn-primary">Get Started</a>
+            </div>
+            
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">🎓 Rwanda's Premier Student Talent Hub</div>
+            <h1 class="hero-title">
+                Discover Exceptional <span class="highlight">INES Students</span>
+                Ready to Transform Your Business
+            </h1>
+            <p class="hero-subtitle">
+                Connect with Rwanda's most talented students from Engineering, Health Sciences, Business, and Applied Sciences. 
+                Access a pool of skilled, motivated, and innovative minds ready to drive your projects forward.
+            </p>
+            
+            <div class="hero-cta">
+                <a href="#skills" class="btn btn-primary">
+                    <i class="fas fa-search"></i>
+                    Explore Student Skills
+                </a>
+                <a href="#departments" class="btn btn-secondary">
+                    <i class="fas fa-graduation-cap"></i>
+                    View Departments
+                </a>
+            </div>
+            
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <span class="stat-number" data-target="1400">1,400</span>
+                    <span class="stat-label">Skilled Students</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" data-target="25">25+</span>
+                    <span class="stat-label">Specializations</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" data-target="95">95%</span>
+                    <span class="stat-label">Success Rate</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Showcase Section -->
+    <section id="skills" class="skills-showcase">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Student Skills</div>
+                <h2 class="section-title">Exceptional Talent Across All Fields</h2>
+                <p class="section-subtitle">
+                    INES students bring diverse skills and expertise to solve your business challenges
+                </p>
+            </div>
+            
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="skill-title">Software Development</h3>
+                    <p class="skill-description">Full-stack developers proficient in modern frameworks and technologies</p>
+                    <div class="skill-tags">
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Python</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-stethoscope"></i>
+                    </div>
+                    <h3 class="skill-title">Healthcare Services</h3>
+                    <p class="skill-description">Trained medical professionals ready to serve communities</p>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Nursing</span>
+                        <span class="skill-tag">Lab Tech</span>
+                        <span class="skill-tag">Pharmacy</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <h3 class="skill-title">Business Analytics</h3>
+                    <p class="skill-description">Data-driven analysts to optimize your business operations</p>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Excel</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">Tableau</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-drafting-compass"></i>
+                    </div>
+                    <h3 class="skill-title">Engineering Design</h3>
+                    <p class="skill-description">Creative engineers skilled in CAD and structural design</p>
+                    <div class="skill-tags">
+                        <span class="skill-tag">AutoCAD</span>
+                        <span class="skill-tag">Civil 3D</span>
+                        <span class="skill-tag">Revit</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <h3 class="skill-title">Research & Innovation</h3>
+                    <p class="skill-description">Scientists conducting cutting-edge research projects</p>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Lab Research</span>
+                        <span class="skill-tag">Data Analysis</span>
+                        <span class="skill-tag">Publications</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 class="skill-title">Creative Design</h3>
+                    <p class="skill-description">Designers creating beautiful and functional solutions</p>
+                    <div class="skill-tags">
+                        <span class="skill-tag">UI/UX</span>
+                        <span class="skill-tag">Photoshop</span>
+                        <span class="skill-tag">Figma</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Departments Section -->
+    <section id="departments" class="departments">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Our Departments</div>
+                <h2 class="section-title">Excellence Across All Disciplines</h2>
+                <p class="section-subtitle">
+                    Discover talented students from every INES department
+                </p>
+            </div>
+            
+            <div class="departments-grid">
+                <div class="department-card">
+                    <div class="department-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3 class="department-title">Engineering & Technology</h3>
+                    <p class="department-description">
+                        450+ students skilled in civil engineering, water engineering, computer science, and architecture
+                    </p>
+                    <div class="department-stats">
+                        <div class="dept-stat">
+                            <span class="dept-stat-number">450+</span>
+                            <span class="dept-stat-label">Students</span>
+                        </div>
+                        <div class="dept-stat">
+                            <span class="dept-stat-number">8</span>
+                            <span class="dept-stat-label">Programs</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="department-card">
+                    <div class="department-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3 class="department-title">Health Sciences</h3>
+                    <p class="department-description">
+                        320+ students trained in nursing, biomedical sciences, pharmacy, and anesthesia
+                    </p>
+                    <div class="department-stats">
+                        <div class="dept-stat">
+                            <span class="dept-stat-number">320+</span>
+                            <span class="dept-stat-label">Students</span>
+                        </div>
+                        <div class="dept-stat">
+                            <span class="dept-stat-number">6</span>
+                            <span class="dept-stat-label">Programs</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="department-card">
+                    <div class="department-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="department-title">Business & Economics</h3>
+                    <p class="department-description">
+                        280+ students specializing in economics, management, statistics, and land valuation
+                    </p>
+                    <div class="department-stats">
+                        <div class="dept-stat">
+                            <span class="dept-stat-number">280+</span>
+                            <span class="dept-stat-label">Students</span>
+                        </div>
+                        <div class="dept-stat">
+                            <span class="dept-stat-number">5</span>
+                            <span class="dept-stat-label">Programs</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="department-card">
+                    <div class="department-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3 class="department-title">Applied Sciences</h3>
+                    <p class="department-description">
+                        180+ students in biotechnology, land survey, and library sciences
+                    </p>
+                    <div class="department-stats">
+                        <div class="dept-stat">
+                            <span class="dept-stat-number">180+</span>
+                            <span class="dept-stat-label">Students</span>
+                        </div>
+                        <div class="dept-stat">
+                            <span class="dept-stat-number">4</span>
+                            <span class="dept-stat-label">Programs</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2 class="cta-title">Partner with INES Students Today</h2>
+            <p class="cta-subtitle">
+                Access Rwanda's brightest minds and transform your business with fresh talent and innovative solutions
+            </p>
+            <div class="cta-buttons">
+                <a href="index.html" class="btn btn-white">
+                    <i class="fas fa-rocket"></i>
+                    Get Started
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    <i class="fas fa-envelope"></i>
+                    Contact Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>INES Career Hub</h3>
+                <p>Connecting talented INES students with opportunities across Rwanda and beyond.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="opportunities.html">Opportunities</a>
+                <a href="skills.html">Skills</a>
+                <a href="network.html">Network</a>
+            </div>
+            <div class="footer-section">
+                <h3>Departments</h3>
+                <a href="#">Engineering</a>
+                <a href="#">Health Sciences</a>
+                <a href="#">Business</a>
+                <a href="#">Applied Sciences</a>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Email: careers@ines.ac.rw</p>
+                <p>Phone: +250 XXX XXX XXX</p>
+                <p>Musanze, Rwanda</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 INES Career Hub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="assets/js/landing.js"></script>
+</body>
+</html>
+                    <div class="dashboard-preview">
+                        <div class="preview-header">
+                            <div class="preview-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <div class="preview-title">INES Career Hub</div>
+                        </div>
+                        <div class="preview-content">
+                            <div class="preview-sidebar">
+                                <div class="sidebar-item active">
+                                    <i class="fas fa-tachometer-alt"></i>
+                                    <span>Dashboard</span>
+                                </div>
+                                <div class="sidebar-item">
+                                    <i class="fas fa-briefcase"></i>
+                                    <span>Opportunities</span>
+                                </div>
+                                <div class="sidebar-item">
+                                    <i class="fas fa-graduation-cap"></i>
+                                    <span>Skills</span>
+                                </div>
+                                <div class="sidebar-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>Network</span>
+                                </div>
+                            </div>
+                            <div class="preview-main">
+                                <div class="preview-cards">
+                                    <div class="preview-card">
+                                        <div class="card-icon">
+                                            <i class="fas fa-building"></i>
+                                        </div>
+                                        <div class="card-content">
+                                            <h4>Civil Engineer</h4>
+                                            <p>Rwanda Construction Ltd</p>
+                                        </div>
+                                    </div>
+                                    <div class="preview-card">
+                                        <div class="card-icon">
+                                            <i class="fas fa-user-nurse"></i>
+                                        </div>
+                                        <div class="card-content">
+                                            <h4>Registered Nurse</h4>
+                                            <p>King Faisal Hospital</p>
+                                        </div>
+                                    </div>
+                                    <div class="preview-card">
+                                        <div class="card-icon">
+                                            <i class="fas fa-chart-bar"></i>
+                                        </div>
+                                        <div class="card-content">
+                                            <h4>Economic Analyst</h4>
+                                            <p>National Bank of Rwanda</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="floating-elements">
+                        <div class="floating-card card-1">
+                            <i class="fas fa-trophy"></i>
+                            <span>Top Performer</span>
+                        </div>
+                        <div class="floating-card card-2">
+                            <i class="fas fa-bell"></i>
+                            <span>New Opportunity</span>
+                        </div>
+                        <div class="floating-card card-3">
+                            <i class="fas fa-star"></i>
+                            <span>Skill Mastered</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="scroll-arrow">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">About INES Career Hub</div>
+                <h2 class="section-title">Empowering Every Student's Journey</h2>
+                <p class="section-subtitle">
+                    We bridge the gap between academic excellence and professional success, 
+                    connecting INES students with opportunities that match their unique talents and aspirations.
+                </p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-features">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-university"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h3>All Departments United</h3>
+                            <p>From Engineering to Health Sciences, Business to Architecture - one platform serves all INES students.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h3>Industry Partnerships</h3>
+                            <p>Direct connections with leading employers across Rwanda and beyond.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h3>Career Growth</h3>
+                            <p>Personalized career paths and skill development programs tailored to your field.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-visual">
+                    <div class="visual-grid">
+                        <div class="grid-item item-1">
+                            <i class="fas fa-users"></i>
+                            <span>1,400+ Students</span>
+                        </div>
+                        <div class="grid-item item-2">
+                            <i class="fas fa-building"></i>
+                            <span>200+ Companies</span>
+                        </div>
+                        <div class="grid-item item-3">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>15+ Departments</span>
+                        </div>
+                        <div class="grid-item item-4">
+                            <i class="fas fa-globe"></i>
+                            <span>Global Reach</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Departments Section -->
+    <section id="departments" class="departments-showcase">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Our Departments</div>
+                <h2 class="section-title">Every Field, Every Dream</h2>
+                <p class="section-subtitle">
+                    Discover opportunities tailored to your department and expertise
+                </p>
+            </div>
+            
+            <div class="departments-carousel">
+                <div class="carousel-container">
+                    <div class="department-slide active" data-department="engineering">
+                        <div class="slide-content">
+                            <div class="slide-icon">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                            <h3>Engineering & Technology</h3>
+                            <p>Build the future with cutting-edge technology and innovative solutions</p>
+                            <div class="slide-stats">
+                                <span>450+ Students</span>
+                                <span>120+ Opportunities</span>
+                            </div>
+                            <ul class="slide-programs">
+                                <li>Water Engineering (WEN)</li>
+                                <li>Civil Engineering (CE)</li>
+                                <li>Computer Science</li>
+                                <li>Architecture</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="department-slide" data-department="health">
+                        <div class="slide-content">
+                            <div class="slide-icon">
+                                <i class="fas fa-heartbeat"></i>
+                            </div>
+                            <h3>Health Sciences</h3>
+                            <p>Heal, care, and transform lives through medical excellence</p>
+                            <div class="slide-stats">
+                                <span>320+ Students</span>
+                                <span>85+ Opportunities</span>
+                            </div>
+                            <ul class="slide-programs">
+                                <li>Biomedical Laboratory Sciences</li>
+                                <li>General Nursing</li>
+                                <li>Pharmacy</li>
+                                <li>Anesthesia</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="department-slide" data-department="business">
+                        <div class="slide-content">
+                            <div class="slide-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h3>Business & Economics</h3>
+                            <p>Drive economic growth and business innovation</p>
+                            <div class="slide-stats">
+                                <span>280+ Students</span>
+                                <span>95+ Opportunities</span>
+                            </div>
+                            <ul class="slide-programs">
+                                <li>Applied Economics</li>
+                                <li>Enterprise Management</li>
+                                <li>Land Management & Valuation</li>
+                                <li>Statistics Applied to Economy</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="department-slide" data-department="sciences">
+                        <div class="slide-content">
+                            <div class="slide-icon">
+                                <i class="fas fa-flask"></i>
+                            </div>
+                            <h3>Applied Sciences</h3>
+                            <p>Discover, research, and innovate for a better tomorrow</p>
+                            <div class="slide-stats">
+                                <span>180+ Students</span>
+                                <span>60+ Opportunities</span>
+                            </div>
+                            <ul class="slide-programs">
+                                <li>Biotechnology</li>
+                                <li>Land Survey</li>
+                                <li>Library & Information Sciences</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="carousel-navigation">
+                    <button class="carousel-btn active" data-slide="0">
+                        <i class="fas fa-cogs"></i>
+                        <span>Engineering</span>
+                    </button>
+                    <button class="carousel-btn" data-slide="1">
+                        <i class="fas fa-heartbeat"></i>
+                        <span>Health</span>
+                    </button>
+                    <button class="carousel-btn" data-slide="2">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Business</span>
+                    </button>
+                    <button class="carousel-btn" data-slide="3">
+                        <i class="fas fa-flask"></i>
+                        <span>Sciences</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-showcase">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Platform Features</div>
+                <h2 class="section-title">Everything You Need to Succeed</h2>
+                <p class="section-subtitle">
+                    Comprehensive tools and resources designed for your career success
+                </p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card card-primary">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <h3>Smart Job Matching</h3>
+                    </div>
+                    <p>AI-powered matching system that connects you with opportunities perfectly suited to your skills and career goals.</p>
+                    <div class="card-features">
+                        <span>✓ Personalized recommendations</span>
+                        <span>✓ Real-time notifications</span>
+                        <span>✓ Application tracking</span>
+                    </div>
+                </div>
+                
+                <div class="feature-card card-secondary">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Skills Development</h3>
+                    </div>
+                    <p>Comprehensive learning paths and skill assessments to help you grow professionally in your chosen field.</p>
+                    <div class="card-features">
+                        <span>✓ Interactive courses</span>
+                        <span>✓ Progress tracking</span>
+                        <span>✓ Certificates</span>
+                    </div>
+                </div>
+                
+                <div class="feature-card card-accent">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Professional Network</h3>
+                    </div>
+                    <p>Connect with alumni, industry professionals, and peers to build meaningful professional relationships.</p>
+                    <div class="card-features">
+                        <span>✓ Alumni network</span>
+                        <span>✓ Mentorship programs</span>
+                        <span>✓ Industry events</span>
+                    </div>
+                </div>
+                
+                <div class="feature-card card-success">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <h3>Career Analytics</h3>
+                    </div>
+                    <p>Data-driven insights into your career progress, market trends, and growth opportunities in your field.</p>
+                    <div class="card-features">
+                        <span>✓ Performance metrics</span>
+                        <span>✓ Market insights</span>
+                        <span>✓ Goal tracking</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <div class="cta-text">
+                    <h2>Ready to Transform Your Career?</h2>
+                    <p>Join thousands of INES students who have already discovered their dream opportunities through our platform.</p>
+                </div>
+                <div class="cta-actions">
+                    <button class="btn btn-primary btn-large" id="joinNowBtn">
+                        <i class="fas fa-rocket"></i>
+                        Join Now - It's Free
+                    </button>
+                    <button class="btn btn-outline btn-large" id="learnMoreBtn">
+                        <i class="fas fa-info-circle"></i>
+                        Learn More
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="landing-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="image.png" alt="INES Logo" class="footer-logo">
+                    <h3>INES Career Hub</h3>
+                    <p>Empowering students across all departments to achieve their career dreams.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Platform</h4>
+                        <a href="opportunities.html">Opportunities</a>
+                        <a href="skills.html">Skills</a>
+                        <a href="network.html">Network</a>
+                        <a href="dashboard.html">Dashboard</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Departments</h4>
+                        <a href="#">Engineering</a>
+                        <a href="#">Health Sciences</a>
+                        <a href="#">Business</a>
+                        <a href="#">Applied Sciences</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Support</h4>
+                        <a href="#">Help Center</a>
+                        <a href="#">Contact Us</a>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 INES Student Career Hub. All rights reserved.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Video Modal -->
+    <div id="videoModal" class="video-modal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <button class="modal-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="video-container">
+                <iframe src="" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="assets/js/landing.js"></script>
+</body>
+</html>
